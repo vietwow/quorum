@@ -9,6 +9,12 @@ toc: top
 
 Every day that changed Quorum, newest first. The [changelog](/about/changelog) shows only the latest days.
 
+## Tuesday, 8 December 2026
+
+### Changed
+
+- Add the changelog entry for 2026-12-07 ([f1029f6](https://github.com/elianiva/quorum/commit/f1029f6e358a44cf298477ec2a701ca94245d6b0))
+
 ## Monday, 7 December 2026
 
 ### Changed
