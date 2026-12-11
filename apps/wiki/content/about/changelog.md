@@ -9,6 +9,12 @@ toc: top
 
 Quorum has no versions. It changes all the time, and this page lists the latest days, newest first, so you can see what moved since you last played. A page on this wiki can lag behind the game by a few days. Older days are in the [full changelog](/about/changelog/all).
 
+## Thursday, 10 December 2026
+
+### Changed
+
+- Add the changelog entry for 2026-12-09 ([f10a1e9](https://github.com/elianiva/quorum/commit/f10a1e9997aea30197be740ba7cef96a872bb1a6))
+
 ## Wednesday, 9 December 2026
 
 ### Changed
@@ -53,11 +59,3 @@ Quorum has no versions. It changes all the time, and this page lists the latest 
 - Name the Research when Users cannot reach a second host yet ([0ffbf67](https://github.com/elianiva/quorum/commit/0ffbf67681cc37d053003e7cc9065e63358bac08))
 - Start analytics, Sentry, the app badge, and seat presence in the Effect UI app ([c8ff88f](https://github.com/elianiva/quorum/commit/c8ff88f15e1be76125a4a464271946c0ec597e94))
 - Add the changelog entry for 2026-12-03 ([4a6b67c](https://github.com/elianiva/quorum/commit/4a6b67cb481f70dffc6d7a72adf3fa54d35a006e))
-
-## Thursday, 3 December 2026
-
-### Changed
-
-- Polish the Sandbox menu and compact HUD ([7cefde4](https://github.com/elianiva/quorum/commit/7cefde444c44032dc328e40482da40b83329f904))
-- Declare Sandboxes in the content language ([af02d90](https://github.com/elianiva/quorum/commit/af02d9055d2c995ea6a1b3fa3f85348ddfb285f5))
-- Rebuild the Sandbox as open scenarios, one per incident ([17429b8](https://github.com/elianiva/quorum/commit/17429b8c136a82590fda99c8074bfeaae79d7f19))
