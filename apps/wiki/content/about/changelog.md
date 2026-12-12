@@ -9,6 +9,12 @@ toc: top
 
 Quorum has no versions. It changes all the time, and this page lists the latest days, newest first, so you can see what moved since you last played. A page on this wiki can lag behind the game by a few days. Older days are in the [full changelog](/about/changelog/all).
 
+## Friday, 11 December 2026
+
+### Changed
+
+- Add the changelog entry for 2026-12-10 ([b57767e](https://github.com/elianiva/quorum/commit/b57767ec5c981caeebf900e526eb09e1529a3f64))
+
 ## Thursday, 10 December 2026
 
 ### Changed
@@ -50,12 +56,3 @@ Quorum has no versions. It changes all the time, and this page lists the latest 
 - Model Links, scaling, and data tiers, and fix the bugs the models found ([e720655](https://github.com/elianiva/quorum/commit/e7206552ca47e358a6968463def97d7e6c404d6d))
 - Check the state machines with spock instead of TLA+ and everystate ([1166099](https://github.com/elianiva/quorum/commit/116609954335de8ba8c3e4f28fd3e41787a99daf))
 - Add the changelog entry for 2026-12-04 ([fa135f4](https://github.com/elianiva/quorum/commit/fa135f4b4331ab5cddd10ee338c6a667de52e9f2))
-
-## Friday, 4 December 2026
-
-### Changed
-
-- Found a Company in one click from the first-run title ([eb2ce36](https://github.com/elianiva/quorum/commit/eb2ce36bb33cf43aef4b67bf5acdd6f87beaa66f))
-- Name the Research when Users cannot reach a second host yet ([0ffbf67](https://github.com/elianiva/quorum/commit/0ffbf67681cc37d053003e7cc9065e63358bac08))
-- Start analytics, Sentry, the app badge, and seat presence in the Effect UI app ([c8ff88f](https://github.com/elianiva/quorum/commit/c8ff88f15e1be76125a4a464271946c0ec597e94))
-- Add the changelog entry for 2026-12-03 ([4a6b67c](https://github.com/elianiva/quorum/commit/4a6b67cb481f70dffc6d7a72adf3fa54d35a006e))
