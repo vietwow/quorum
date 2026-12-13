@@ -9,6 +9,12 @@ toc: top
 
 Quorum has no versions. It changes all the time, and this page lists the latest days, newest first, so you can see what moved since you last played. A page on this wiki can lag behind the game by a few days. Older days are in the [full changelog](/about/changelog/all).
 
+## Saturday, 12 December 2026
+
+### Changed
+
+- Add the changelog entry for 2026-12-11 ([7d9e5b6](https://github.com/elianiva/quorum/commit/7d9e5b67a53709ba66ad80fd400beeddecad54f8))
+
 ## Friday, 11 December 2026
 
 ### Changed
@@ -47,12 +53,3 @@ Quorum has no versions. It changes all the time, and this page lists the latest 
 - Hold deploys while any incident runs ([e7fdd04](https://github.com/elianiva/quorum/commit/e7fdd046bf7f8ab3af9ddd0af9700429d1a7886a))
 - Stop reporting errors from Dark Reader and browser-injected scripts ([48b3c5e](https://github.com/elianiva/quorum/commit/48b3c5e174ae5e0a7ea2e7842cc45318589d3c0d))
 - Add the changelog entry for 2026-12-05 ([fa27f01](https://github.com/elianiva/quorum/commit/fa27f011f1debfcd56791130614c73c705f2a145))
-
-## Saturday, 5 December 2026
-
-### Changed
-
-- Reload once per build when a deploy removes a chunk, and do not report it ([cc6d85e](https://github.com/elianiva/quorum/commit/cc6d85e9c3bab5285b100ad38d6a6f484ddb26b1))
-- Model Links, scaling, and data tiers, and fix the bugs the models found ([e720655](https://github.com/elianiva/quorum/commit/e7206552ca47e358a6968463def97d7e6c404d6d))
-- Check the state machines with spock instead of TLA+ and everystate ([1166099](https://github.com/elianiva/quorum/commit/116609954335de8ba8c3e4f28fd3e41787a99daf))
-- Add the changelog entry for 2026-12-04 ([fa135f4](https://github.com/elianiva/quorum/commit/fa135f4b4331ab5cddd10ee338c6a667de52e9f2))
